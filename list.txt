@@ -1,0 +1,42 @@
+channel:MIT OpenCourseWare
+
+title:6.036 Introduction to Machine Learning, Fall 2017
+
+views:0
+
+description:This course covers the fundamentals of machine learning. Topics include supervised learning, unsupervised learning, and reinforcement learning. We will also discuss various algorithms such as linear regression, logistic regression, support vector machines, and decision trees. This course is suitable for students with a background in calculus, linear algebra, and probability.
+
+link:https://www.youtube.com/watch?v=yQ3f_h31X1s
+
+title:6.S191 Introduction to Deep Learning
+
+views:0
+
+description:This course provides an introduction to deep learning, a subfield of machine learning that focuses on artificial neural networks. Topics include neural network architectures, training algorithms, and applications in image recognition, natural language processing, and speech recognition. This course is suitable for students with a background in calculus, linear algebra, and probability.
+
+link:https://www.youtube.com/watch?v=x_rA9aL551Y
+
+title:6.034 Artificial Intelligence, Fall 2010
+
+views:0
+
+description:This course covers the fundamentals of artificial intelligence, including search algorithms, knowledge representation, and machine learning. Topics include rule-based systems, expert systems, and neural networks. This course is suitable for students with a background in computer science and mathematics.
+
+link:https://www.youtube.com/watch?v=KztVxFq2z24
+
+title:6.867 Machine Learning, Fall 2006
+
+views:0
+
+description:This course provides a more advanced treatment of machine learning, covering topics such as graphical models, kernel methods, and optimization techniques. This course is suitable for students with a strong background in mathematics and computer science.
+
+link:https://www.youtube.com/watch?v=7j_p3n5n2Y8
+
+title:6.867 Machine Learning, Fall 2011
+
+views:0
+
+description:This course provides a more advanced treatment of machine learning, covering topics such as graphical models, kernel methods, and optimization techniques. This course is suitable for students with a strong background in mathematics and computer science.
+
+link:https://www.youtube.com/watch?v=3r3S08J01_4
+
