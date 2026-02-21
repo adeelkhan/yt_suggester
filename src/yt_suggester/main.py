@@ -29,18 +29,12 @@ class YTFlow(Flow[YTState]):
     def pre_process_yt_channels(self): 
         """Runs channel search for each channel"""
         print("Doing pre-processing")
-        # self.state.topic = inputs.topic 
-        # self.state.channel_list.extend(inputs.channel_list) 
-        
-        print(self.state)
-
         return self.state.channel_list
 
     @listen(pre_process_yt_channels)
     def search_yt_channels(self, channel_list):
         """Using tool to get the best videos and get structured output"""
         
-        print(channel_list)
         for ch in channel_list:
             result = (
                 YtSuggester()
@@ -72,8 +66,10 @@ class YTFlow(Flow[YTState]):
 
 def kickoff():
     yt_flow = YTFlow()
-    # yt_flow.kickoff(inputs={"channel_list": ["@mitocw", "@stanfordonline", "@BerkeleyEECS", "@CMU-Online"], "topic": "machine learning"})
-    yt_flow.kickoff(inputs={"channel_list": ["@mitocw"], "topic": "machine learning"})
+    # channel = input("What is the youtube channel name:? ")
+    channel = "@mitocw"
+    topic = input("Name the topic:? ")
+    yt_flow.kickoff(inputs={"channel_list": [channel], "topic": topic})
 
 
 if __name__ == "__main__":
